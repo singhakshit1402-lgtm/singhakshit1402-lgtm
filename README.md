@@ -20,7 +20,7 @@
   <a href="mailto:singh.akshit.1402@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://your-portfolio-link.com" target="_blank">
+  <a href="https://ki-world.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-70A5FD?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://x.com/YOUR_X_HANDLE" target="_blank">
